@@ -1,0 +1,23 @@
+# Outgoing email settings
+
+production:
+  delivery_method: :smtp
+  smtp_settings:
+    enable_starttls: true
+    address: "smtp.gmail.com" 
+    port: 587
+    domain: "smtp.gmail.com" 
+    authentication: :plain
+    user_name: redmine@facpce.org.ar
+    password: xbwv sycr mgur oplc
+  
+development:
+  delivery_method: :smtp
+  smtp_settings:
+    enable_starttls: true
+    address: "smtp.gmail.com" 
+    port: 587
+    domain: "smtp.gmail.com" 
+    authentication: :plain
+    user_name: redmine@facpce.org.ar
+    password: xbwv sycr mgur oplc
